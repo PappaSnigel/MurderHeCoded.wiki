@@ -1,6 +1,8 @@
 Welcome to the MurderHeCoded wiki!
 
-This application generates a murder story using emerging agents.
+This application generates a murder story using emerging agents and is part of NaNoGenMo.
+
+Obs! One generated story is included under the temp folder called "Murder over Mars" and its 83063 words long.
 
 The input should be the description/premise of the story,
 
